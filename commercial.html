@@ -1,82 +1,82 @@
+<!DOCTYPE html>
 <html>
-    <head>
-        <title>Billie Rose Owen</title>
-        <meta name="title" content="TEMP">
+<head>
+    <title>Billie Rose Owen</title>
+    <meta name="title" content="TEMP">
 
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0 minimal-ui">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <link rel="stylesheet" href="style_work.css"/>
+    <link rel="stylesheet" href="style_3.css"/>
 
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Pinyon+Script&display=swap" rel="stylesheet">
-        <link rel="icon" href="images/icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Pinyon+Script&display=swap" rel="stylesheet">
 
-    </head>
+    <link rel="icon" href="images/icon.png">
+</head>
 
 <body>
 
-
-    <script>
-
-        $(window).scroll(function(){
-            $("span").css("opacity", 1 - $(window).scrollTop() / 140);
-          });
-    </script>
-
-
-
-
-
 <div id="nav">
 
-  <div id="name"><a href="index.html">Billie Rose Owen</a></div>
+    <div id="name"><a href="index.html">Billie Rose Owen</a></div>
 
-  <div id="links_center">
-    <a href="editorial.html">Editorial</a>,
-    <a href="commercial.html">Commercial</a>,
-    <a href="other.html">Other</a>
+    <div id="links_center">
+        <a href="editorial.html">Editorial</a>,
+        <a href="commercial.html">Commercial</a>,
+        <a href="celebrity.html">Celebrity</a>
+    </div>
 
-  </div>
-
-  <div id="links_right">
-    <a href="about.html">About</a>,
-    <a href="mailto:billierose.alice@gmail.com">Email</a>,
-    <a href="https://www.instagram.com/billieroseowen/" target="_blank">IG</a> ⟡
-  </div>
+    <div id="links_right">
+        <a href="about.html">About</a>,
+        <a href="mailto:billierose.alice@gmail.com">Email</a>,
+        <a href="https://www.instagram.com/billieroseowen/" target="_blank">IG</a><span> ⟡</span>
+    </div>
 
 </div>
 
-<div id="header">
-    <br><br><br><br><br><br><br><br><br><br>
-⟡ COMING SOON ⟡
-</div>
+<br>
 
-<div id="desc">
-</div>
-
-<!--
 <div id="gallery">
-    <img src="imgs/img1.jpg" alt="">
-    <img src="imgs/img2.jpg" alt="">
-    <img src="imgs/img3.jpg" alt="">
-    <img src="imgs/img4.jpg" alt="">
-    <img src="imgs/img5.jpg" alt="">
-    <img src="imgs/img6.jpg" alt="">
-    <img src="imgs/img7.jpg" alt="">
-    <img src="imgs/img8.jpg" alt="">
-    <img src="imgs/img9.jpg" alt="">
-    <img src="imgs/img10.jpg" alt="">
+
+    <img src="imgs/comm_sandyliang1.jpg" class="gallery-image">
+    <img src="imgs/comm_sandyliang2.jpg" class="gallery-image">
+    <img src="imgs/comm_sandyliang3.jpg" class="gallery-image">
+    <img src="imgs/comm_swissgear2.jpg" class="gallery-image">
+    <img src="imgs/comm_swissgear1.jpg" class="gallery-image">
+    <img src="imgs/comm_hero2.jpg" class="gallery-image">
+    <img src="imgs/comm_hero3.jpg" class="gallery-image">
+    <img src="imgs/comm_hero4.jpg" class="gallery-image">
+    <img src="imgs/comm_hero1.jpg" class="gallery-image">
+    <img src="imgs/comm_zara.jpg" class="gallery-image">
+    <img src="imgs/comm_zara1.jpg" class="gallery-image">
+    <img src="imgs/comm_zara2.jpg" class="gallery-image">
+    <img src="imgs/comm_01.png" class="gallery-image">
+    <img src="imgs/comm_02.png" class="gallery-image">
+    <img src="imgs/comm_03.png" class="gallery-image">
+    <img src="imgs/comm_jolie.jpg" class="gallery-image">
+<video class="gallery-image" preload="metadata" playsinline controls poster="imgs/comm_touchland1.jpg">
+    <source src="imgs/comm_touchland1.mov" type="video/mp4">
+</video>
 
 </div>
 
--->
+<script>
+const gallery = document.getElementById("gallery");
+
+gallery.addEventListener("wheel", function(e) {
+    if (window.innerWidth >= 700 && Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+        e.preventDefault();
+        gallery.scrollLeft += e.deltaY;
+    }
+}, { passive: false });
+</script>
 
 </body>
 
 
-  
+
 </html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Billie Rose Owen</title>
+    <meta name="title" content="TEMP">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style_3.css"/>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="images/icon.png">
+</head>
+
+<body>
+
+<div id="nav">
+
+    <div id="name"><a href="index.html">Billie Rose Owen</a></div>
+
+    <div id="links_center">
+        <a href="editorial.html">Editorial</a>,
+        <a href="commercial.html">Commercial</a>,
+        <a href="celebrity.html">Celebrity</a>
+    </div>
+
+    <div id="links_right">
+        <a href="about.html">About</a>,
+        <a href="mailto:billierose.alice@gmail.com">Email</a>,
+        <a href="https://www.instagram.com/billieroseowen/" target="_blank">IG</a><span> ⟡</span>
+    </div>
+
+</div>
+
+<br>
+
+<div id="gallery">
+
+    <img src="imgs/celeb.jpg" class="gallery-image">
+    <img src="imgs/celeb1.jpg" class="gallery-image">
+    <img src="imgs/celeb2.jpg" class="gallery-image">
+    <img src="imgs/celeb3.jpg" class="gallery-image">
+    <img src="imgs/celeb4.jpg" class="gallery-image">
+    <img src="imgs/celeb5.jpg" class="gallery-image">
+    <img src="imgs/celeb6.jpg" class="gallery-image">
+    <img src="imgs/celeb7.jpg" class="gallery-image">
+    <img src="imgs/celeb8.jpg" class="gallery-image">
+    <img src="imgs/celeb9.jpg" class="gallery-image">
+    <img src="imgs/celeb10.jpg" class="gallery-image">
+    <img src="imgs/celeb11.jpg" class="gallery-image">
+    <img src="imgs/celeb12.jpg" class="gallery-image">
+    <img src="imgs/celeb13.jpg" class="gallery-image">
+    <img src="imgs/celeb14.jpg" class="gallery-image">
+    <img src="imgs/celeb15.jpg" class="gallery-image">
+    <img src="imgs/celeb16.jpg" class="gallery-image">
+
+
+</div>
+
+<script>
+const gallery = document.getElementById("gallery");
+
+gallery.addEventListener("wheel", function(e) {
+    if (window.innerWidth >= 700 && Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+        e.preventDefault();
+        gallery.scrollLeft += e.deltaY;
+    }
+}, { passive: false });
+</script>
+
+</body>
+
+
+
+</html>
